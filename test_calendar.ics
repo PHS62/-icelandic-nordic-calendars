@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Icelandic-Nordic Test Calendar
+X-WR-TIMEZONE:Europe/Reykjavik
+
+BEGIN:VEVENT
+UID:sumardagurinnfyrsti-2026@example.com
+DTSTAMP:20250827T154402Z
+SUMMARY:☀️ Sumardagurinn fyrsti
+DESCRIPTION:Fyrsti dagur sumars samkvæmt íslenska misseristalinu.
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lucia-2025@example.com
+DTSTAMP:20250827T154402Z
+SUMMARY:🎶 Lucia (Svíþjóð)
+DESCRIPTION:Sænsk hátíð haldin 13. desember með söng og kertaljósum.
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+END:VEVENT
+
+END:VCALENDAR
